@@ -1,0 +1,38 @@
+ASX Code,Issuer,Name,Type,Coupon,Maturity,Currency,Notes
+GSBG26,Commonwealth of Australia,Treasury Bond 4.25% 21-04-2026,Government Bond,4.25%,2026-04-21,AUD,eAGB - Fixed Rate
+GSBQ26,Commonwealth of Australia,Treasury Bond 0.50% 21-09-2026,Government Bond,0.50%,2026-09-21,AUD,eAGB - Fixed Rate
+GSBG27,Commonwealth of Australia,Treasury Bond 4.75% 21-04-2027,Government Bond,4.75%,2027-04-21,AUD,eAGB - Fixed Rate
+GSBU27,Commonwealth of Australia,Treasury Bond 2.75% 21-11-2027,Government Bond,2.75%,2027-11-21,AUD,eAGB - Fixed Rate
+GSBI28,Commonwealth of Australia,Treasury Bond 2.25% 21-05-2028,Government Bond,2.25%,2028-05-21,AUD,eAGB - Fixed Rate
+GSBU28,Commonwealth of Australia,Treasury Bond 2.75% 21-11-2028,Government Bond,2.75%,2028-11-21,AUD,eAGB - Fixed Rate
+GSBG29,Commonwealth of Australia,Treasury Bond 3.25% 21-04-2029,Government Bond,3.25%,2029-04-21,AUD,eAGB - Fixed Rate
+GSBU29,Commonwealth of Australia,Treasury Bond 2.75% 21-11-2029,Government Bond,2.75%,2029-11-21,AUD,eAGB - Fixed Rate
+GSBI30,Commonwealth of Australia,Treasury Bond 2.50% 21-05-2030,Government Bond,2.50%,2030-05-21,AUD,eAGB - Fixed Rate
+GSBW30,Commonwealth of Australia,Treasury Bond 1.00% 21-12-2030,Government Bond,1.00%,2030-12-21,AUD,eAGB - Fixed Rate
+GSBK31,Commonwealth of Australia,Treasury Bond 1.50% 21-06-2031,Government Bond,1.50%,2031-06-21,AUD,eAGB - Fixed Rate
+GSBU31,Commonwealth of Australia,Treasury Bond 1.00% 21-11-2031,Government Bond,1.00%,2031-11-21,AUD,eAGB - Fixed Rate
+GSBI32,Commonwealth of Australia,Treasury Bond 1.25% 21-05-2032,Government Bond,1.25%,2032-05-21,AUD,eAGB - Fixed Rate
+GSBU32,Commonwealth of Australia,Treasury Bond 1.75% 21-11-2032,Government Bond,1.75%,2032-11-21,AUD,eAGB - Fixed Rate
+GSBG33,Commonwealth of Australia,Treasury Bond 4.50% 21-04-2033,Government Bond,4.50%,2033-04-21,AUD,eAGB - Fixed Rate
+GSBU33,Commonwealth of Australia,Treasury Bond 3.00% 21-11-2033,Government Bond,3.00%,2033-11-21,AUD,eAGB - Fixed Rate
+GSBI34,Commonwealth of Australia,Treasury Bond 3.75% 21-05-2034,Government Bond,3.75%,2034-05-21,AUD,eAGB - Fixed Rate
+GSBW34,Commonwealth of Australia,Treasury Bond 3.50% 21-12-2034,Government Bond,3.50%,2034-12-21,AUD,eAGB - Fixed Rate
+GSBK35,Commonwealth of Australia,Treasury Bond 2.75% 21-06-2035,Government Bond,2.75%,2035-06-21,AUD,eAGB - Fixed Rate
+GSBW35,Commonwealth of Australia,Treasury Bond 4.25% 21-12-2035,Government Bond,4.25%,2035-12-21,AUD,eAGB - Fixed Rate
+GSBE36,Commonwealth of Australia,Treasury Bond 4.25% 21-03-2036,Government Bond,4.25%,2036-03-21,AUD,eAGB - Fixed Rate
+GSBG37,Commonwealth of Australia,Treasury Bond 3.75% 21-04-2037,Government Bond,3.75%,2037-04-21,AUD,eAGB - Fixed Rate
+GSBI38,Commonwealth of Australia,Treasury Bond 5.00% 21-05-2038,Government Bond,5.00%,2038-05-21,AUD,eAGB - Fixed Rate
+GSBK39,Commonwealth of Australia,Treasury Bond 3.25% 21-06-2039,Government Bond,3.25%,2039-06-21,AUD,eAGB - Fixed Rate
+GSBI41,Commonwealth of Australia,Treasury Bond 2.75% 21-05-2041,Government Bond,2.75%,2041-05-21,AUD,eAGB - Fixed Rate
+GSBE47,Commonwealth of Australia,Treasury Bond 3.00% 21-03-2047,Government Bond,3.00%,2047-03-21,AUD,eAGB - Fixed Rate
+GSBK51,Commonwealth of Australia,Treasury Bond 1.75% 21-06-2051,Government Bond,1.75%,2051-06-21,AUD,eAGB - Fixed Rate
+GSBK54,Commonwealth of Australia,Treasury Bond 4.75% 21-06-2054,Government Bond,4.75%,2054-06-21,AUD,eAGB - Fixed Rate
+AYUHD,Australian Unity Limited,Simple Bond 3-BBSW+2.15% 15-12-2026,Corporate Bond,BBSW+2.15%,2026-12-15,AUD,Floating - Retail accessible
+CVCHB,CVC Limited,Bond 3-BBSW+4.50% 11-12-2028,Corporate Bond,BBSW+4.50%,2028-12-11,AUD,Floating - Retail
+AYUHE,Australian Unity Limited,Simple Bond 3-BBSW+2.50% 15-12-2028,Corporate Bond,BBSW+2.50%,2028-12-15,AUD,Floating - Retail accessible
+SNCHA,Sandon Capital Investments,Bond 8.50% / 4.80% 10-07-2030,Corporate Bond,4.80% (was 8.50%),2030-07-10,AUD,Subordinated - Retail
+RAMHA,RAM Income Capital,Bond 1-BBSW+3.00% 10-04-2032,Structured Note,BBSW+3.00%,2032-04-10,AUD,Secured Monthly - Retail
+CIMHA,Challenger IM Capital,Bond 1-BBSW+2.75% 06-09-2032,Structured Note,BBSW+2.75%,2032-09-06,AUD,Monthly - Retail
+DMNHA,Dominion Investment Group,Bond 1-BBSW+3.00% 11-10-2032,Structured Note,BBSW+3.00%,2032-10-11,AUD,Monthly - Retail
+SPPHA,Stonepeak-Plus Infra Debt,Bond 1-BBSW+3.25% 06-12-2032,Structured Note,BBSW+3.25%,2032-12-06,AUD,Monthly - Retail
+MA2HA,Ma Credit Portfolio Holdings,Bond 1-BBSW+3.25% 10-12-2032,Structured Note,BBSW+3.25%,2032-12-10,AUD,Secured Monthly - Retail
