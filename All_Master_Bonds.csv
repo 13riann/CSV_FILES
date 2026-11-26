@@ -1,0 +1,88 @@
+Code,Issuer,Bond_Name,Coupon,Maturity,Currency,Sector,ISIN,Type,Notes,Market
+GOV,New Zealand Government,NZ Government 4.50% Apr 2027,4.5,15/04/2027,NZD,Government,NZGOVDT427C1,,NZGB,NZ
+GOV,New Zealand Government,NZ Government 0.25% May 2028,0.25,15/05/2028,NZD,Government,NZGOVDT528C6,,NZGB,NZ
+GOV,New Zealand Government,NZ Government 3.00% Apr 2029,3,20/04/2029,NZD,Government,NZGOVDT429C7,,NZGB,NZ
+GOV,New Zealand Government,NZ Government 4.50% May 2030,4.5,15/05/2030,NZD,Government,,,NZGB,NZ
+GOV,New Zealand Government,NZ Government 1.50% May 2031,1.5,15/05/2031,NZD,Government,NZGOVDT531C0,,NZGB,NZ
+GOV,New Zealand Government,NZ Government 2.00% May 2032,2,15/05/2032,NZD,Government,NZGOVDT532C8,,NZGB,NZ
+GOV,New Zealand Government,NZ Government 2.75% Apr 2037,2.75,20/04/2037,NZD,Government,NZGOVDT437C0,,NZGB,NZ
+GOV,New Zealand Government,NZ Government 1.75% May 2041,1.75,15/05/2041,NZD,Government,NZGOVDT541C9,,NZGB,NZ
+GOV,New Zealand Government,NZ Government 2.75% May 2051,2.75,15/05/2051,NZD,Government,NZGOVDT551C8,,NZGB,NZ
+AKC130,Auckland Council,Auckland Council ~5.91%,5.91,,NZD,Municipal,,,Council,NZ
+AKC140,Auckland Council,Auckland Council 3.24%,3.24,,NZD,Municipal,,,Council,NZ
+AKC150,Auckland Council,Auckland Council 3.68%,3.68,,NZD,Municipal,,,Council,NZ
+LGF,NZ Local Government Funding Agency,LGFA various (multiple series),,,NZD,Municipal,,,LGFA - multiple lines on NZDX,NZ
+ANB180,ANZ Bank New Zealand,ANZ NZ ~4.03%,4.03,,NZD,Financial,,,Senior,NZ
+ANB190,ANZ Bank New Zealand,ANZ NZ ~4.41%,4.41,,NZD,Financial,,,Senior,NZ
+ABB110,ASB Bank,ASB 5.928% Nov 2026,5.928,16/11/2026,NZD,Financial,NZABBDG006C3,,Senior,NZ
+ABB100,ASB Bank,ASB 5.524% Jun 2027,5.524,21/06/2027,NZD,Financial,NZABBDT044C9,,Senior,NZ
+ABB120,ASB Bank,ASB 4.10% Sep 2030,4.1,2/09/2030,NZD,Financial,NZABBDG007C1,,Senior,NZ
+ABB130,ASB Bank,ASB ~4.78% Nov 2031 (new retail),4.782,19/11/2031,NZD,Financial,,,New retail offer Nov 2026,NZ
+KWB1T2,Kiwibank,Kiwibank Tier 2 ~5.00%,5,,NZD,Financial,,,Tier 2,NZ
+KWB2T2,Kiwibank,Kiwibank Tier 2 ~5.29%,5.29,,NZD,Financial,,,Tier 2,NZ
+AIR030,Air New Zealand,Air NZ ~4.81%,4.81,,NZD,Infrastructure,,,Airline,NZ
+AIA240,Auckland Airport,AIA 3.29% Nov 2026,3.29,17/11/2026,NZD,Infrastructure,,,Airport,NZ
+AIA250,Auckland Airport,AIA 5.67% May 2028,5.67,9/05/2028,NZD,Infrastructure,,,Airport,NZ
+AIA260,Auckland Airport,AIA 5.29% Nov 2028,5.29,17/11/2028,NZD,Infrastructure,,,Airport,NZ
+AIA270,Auckland Airport,AIA 6.22% Nov 2029,6.22,2/11/2029,NZD,Infrastructure,,,Airport,NZ
+AIA280,Auckland Airport,AIA 5.45% Nov 2030,5.45,15/11/2030,NZD,Infrastructure,,,Airport,NZ
+AIA290,Auckland Airport,AIA 4.04% Apr 2031,4.04,8/04/2031,NZD,Infrastructure,NZAIAD0290L4,,Airport,NZ
+AIA300,Auckland Airport,AIA new retail Nov 2031,,17/11/2031,NZD,Infrastructure,,,New retail offer Nov 2026,NZ
+,Transpower,Transpower various,,,NZD,Infrastructure,,,Utility - AA rated,NZ
+,Vector,Vector various,,,NZD,Infrastructure,,,Utility,NZ
+,Contact Energy,Contact Energy various,,,NZD,Energy,,,Energy,NZ
+,Genesis Energy,Genesis Energy various,,,NZD,Energy,,,Energy,NZ
+,Meridian Energy,Meridian Energy various,,,NZD,Energy,,,Energy,NZ
+,Chorus,Chorus NZD bonds,,,NZD,Communications,,,If NZDX listed,NZ
+KPG070,Kiwi Property Group,Kiwi Property ~4.95%,4.95,,NZD,Property,,,Property,NZ
+KPG080,Kiwi Property Group,Kiwi Property ~5.36%,5.36,,NZD,Property,,,Property,NZ
+GSBG26,Commonwealth of Australia,Treasury Bond 4.25% 21-04-2026,4.25%,21/04/2026,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBQ26,Commonwealth of Australia,Treasury Bond 0.50% 21-09-2026,0.50%,21/09/2026,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBG27,Commonwealth of Australia,Treasury Bond 4.75% 21-04-2027,4.75%,21/04/2027,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBU27,Commonwealth of Australia,Treasury Bond 2.75% 21-11-2027,2.75%,21/11/2027,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBI28,Commonwealth of Australia,Treasury Bond 2.25% 21-05-2028,2.25%,21/05/2028,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBU28,Commonwealth of Australia,Treasury Bond 2.75% 21-11-2028,2.75%,21/11/2028,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBG29,Commonwealth of Australia,Treasury Bond 3.25% 21-04-2029,3.25%,21/04/2029,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBU29,Commonwealth of Australia,Treasury Bond 2.75% 21-11-2029,2.75%,21/11/2029,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBI30,Commonwealth of Australia,Treasury Bond 2.50% 21-05-2030,2.50%,21/05/2030,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBW30,Commonwealth of Australia,Treasury Bond 1.00% 21-12-2030,1.00%,21/12/2030,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBK31,Commonwealth of Australia,Treasury Bond 1.50% 21-06-2031,1.50%,21/06/2031,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBU31,Commonwealth of Australia,Treasury Bond 1.00% 21-11-2031,1.00%,21/11/2031,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBI32,Commonwealth of Australia,Treasury Bond 1.25% 21-05-2032,1.25%,21/05/2032,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBU32,Commonwealth of Australia,Treasury Bond 1.75% 21-11-2032,1.75%,21/11/2032,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBG33,Commonwealth of Australia,Treasury Bond 4.50% 21-04-2033,4.50%,21/04/2033,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBU33,Commonwealth of Australia,Treasury Bond 3.00% 21-11-2033,3.00%,21/11/2033,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBI34,Commonwealth of Australia,Treasury Bond 3.75% 21-05-2034,3.75%,21/05/2034,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBW34,Commonwealth of Australia,Treasury Bond 3.50% 21-12-2034,3.50%,21/12/2034,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBK35,Commonwealth of Australia,Treasury Bond 2.75% 21-06-2035,2.75%,21/06/2035,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBW35,Commonwealth of Australia,Treasury Bond 4.25% 21-12-2035,4.25%,21/12/2035,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBE36,Commonwealth of Australia,Treasury Bond 4.25% 21-03-2036,4.25%,21/03/2036,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBG37,Commonwealth of Australia,Treasury Bond 3.75% 21-04-2037,3.75%,21/04/2037,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBI38,Commonwealth of Australia,Treasury Bond 5.00% 21-05-2038,5.00%,21/05/2038,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBK39,Commonwealth of Australia,Treasury Bond 3.25% 21-06-2039,3.25%,21/06/2039,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBI41,Commonwealth of Australia,Treasury Bond 2.75% 21-05-2041,2.75%,21/05/2041,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBE47,Commonwealth of Australia,Treasury Bond 3.00% 21-03-2047,3.00%,21/03/2047,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBK51,Commonwealth of Australia,Treasury Bond 1.75% 21-06-2051,1.75%,21/06/2051,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+GSBK54,Commonwealth of Australia,Treasury Bond 4.75% 21-06-2054,4.75%,21/06/2054,AUD,,,Government Bond,eAGB - Fixed Rate,AU
+AYUHD,Australian Unity Limited,Simple Bond 3-BBSW+2.15% 15-12-2026,BBSW+2.15%,15/12/2026,AUD,,,Corporate Bond,Floating - Retail accessible,AU
+CVCHB,CVC Limited,Bond 3-BBSW+4.50% 11-12-2028,BBSW+4.50%,11/12/2028,AUD,,,Corporate Bond,Floating - Retail,AU
+AYUHE,Australian Unity Limited,Simple Bond 3-BBSW+2.50% 15-12-2028,BBSW+2.50%,15/12/2028,AUD,,,Corporate Bond,Floating - Retail accessible,AU
+SNCHA,Sandon Capital Investments,Bond 8.50% / 4.80% 10-07-2030,4.80% (was 8.50%),10/07/2030,AUD,,,Corporate Bond,Subordinated - Retail,AU
+RAMHA,RAM Income Capital,Bond 1-BBSW+3.00% 10-04-2032,BBSW+3.00%,10/04/2032,AUD,,,Structured Note,Secured Monthly - Retail,AU
+CIMHA,Challenger IM Capital,Bond 1-BBSW+2.75% 06-09-2032,BBSW+2.75%,6/09/2032,AUD,,,Structured Note,Monthly - Retail,AU
+DMNHA,Dominion Investment Group,Bond 1-BBSW+3.00% 11-10-2032,BBSW+3.00%,11/10/2032,AUD,,,Structured Note,Monthly - Retail,AU
+SPPHA,Stonepeak-Plus Infra Debt,Bond 1-BBSW+3.25% 06-12-2032,BBSW+3.25%,6/12/2032,AUD,,,Structured Note,Monthly - Retail,AU
+MA2HA,Ma Credit Portfolio Holdings,Bond 1-BBSW+3.25% 10-12-2032,BBSW+3.25%,10/12/2032,AUD,,,Structured Note,Secured Monthly - Retail,AU
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,minssing data ,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,Code,ISIN,Maturity,,,,,,
+,,AKC130,NZAKCDT520C6,28/09/2050,,,,,,
+,,AKC140,NZAKCDT547C9,20/10/2027,,,,,,
+,,AKC150,NZAKCDT595C8,27/09/2028,,,,,,
+,,ANB180,NZANBDT025C4,16/02/2028,,,,,,
+,,ANB190,NZANBDT026C2,20/02/2030,,,,,,

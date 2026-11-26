@@ -1,0 +1,130 @@
+Ticker,Company,Price (NZD),Dividend,Dividend Yield (%),Div Yield (decimal),Payout Ratio,Payout Freq,Market Cap,Volume,Revenue,Sector,Industry,Country,P/E
+TWR,Tower Limited,NZ$2.1,0.25,11.905,0.119,1.4794,Semi-Annual,721.16M,69490.0,606.02M,Financial Services,Insurance - Property & Casualty,NZ,12.77
+LIC,Livestock Improvement Corporation Limited,NZ$1.15,0.12,10.435,0.1043,0.8013,Annual,163.70M,1220.0,314.80M,Consumer Defensive,Agricultural Farm Products,NZ,7.67
+NZM,NZME Limited,NZ$0.965,0.09,9.326,0.0933,0.8419,Semi-Annual,181.60M,6823.0,342.83M,Communication Services,Entertainment,NZ,9.15
+SEK,Seeka Limited,NZ$5.08,0.55,10.827,0.1083,0.4352,Semi-Annual,217.58M,19602.0,,,Agricultural Farm Products,NZ,5.47
+SKT,SKY Network Television Limited,NZ$3.81,0.34,8.924,0.0892,0.6944,Semi-Annual,525.62M,140444.0,824.84M,Communication Services,Entertainment,NZ,8.89
+FCG,Fonterra Co-operative Group Limited,NZ$5.29,0.57,10.775,0.1077,0.4632,Semi-Annual,12.66B,528153.0,25.40B,Consumer Defensive,Dairy Products,NZ,4.89
+SPK,Spark New Zealand Limited,NZ$2.14,0.16,7.477,0.0748,0.7756,Semi-Annual,4.04B,928565.0,3.95B,Communication Services,Telecom Services,NZ,8.11
+GNE,Genesis Energy Limited,NZ$2.39,0.15,6.276,0.0628,1.4935,Semi-Annual,3.13B,156591.0,2.83B,Utilities,Independent Power Producers,NZ,32.92
+FSF,Fonterra Shareholders' Fund,,,,,,,,,287.00M,Financial Services,Asset Management,NZ,0.0
+SPG,Stride Property Group,NZ$1.13,0.08,7.08,0.0708,1.4312,Quarterly,633.27M,137947.0,146.69M,Real Estate,Real Estate Services,NZ,20.36
+MFB,My Food Bag Group Limited,NZ$0.32,0.02,6.25,0.0625,0.5159,Semi-Annual,81.45M,8418.0,170.22M,Consumer Cyclical,Restaurants,NZ,11.92
+IPL,Investore Property Limited,NZ$1.04,0.07,6.731,0.0673,0.7741,Quarterly,392.73M,92108.0,81.00M,Real Estate,REIT - Retail,NZ,13.02
+KPG,Kiwi Property Group Limited,NZ$0.94,0.06,6.383,0.0638,1.3874,Quarterly,1.55B,148909.0,271.38M,Real Estate,REIT - Diversified,NZ,30.72
+SDL,Solution Dynamics Limited,NZ$0.645,0.04,6.202,0.062,1.9136,Semi-Annual,9.17M,65.0,31.33M,Technology,Software - Application,NZ,24.0
+CMO,The Colonial Motor Company Limited,NZ$7.05,0.4,5.674,0.0567,0.5759,Semi-Annual,230.50M,2936.0,1.07B,Consumer Cyclical,Auto - Dealerships,NZ,11.6
+HGH,Heartland Group Holdings Limited,NZ$1.26,0.07,5.556,0.0556,0.4758,Semi-Annual,1.19B,203514.0,326.12M,Financial Services,Banks - Regional,NZ,12.74
+DGL,Delegat Group Limited,NZ$4.3,0.22,5.116,0.0512,0.5125,Annual,434.86M,2185.0,364.12M,Consumer Defensive,Beverages - Wineries & Distilleries,NZ,11.02
+ARG,Argosy Property Limited,NZ$1.045,0.07,6.699,0.067,0.3029,Quarterly,913.30M,114190.0,159.81M,Real Estate,REIT - Diversified,NZ,7.06
+CNU,Chorus Limited,NZ$8.3,0.6,7.229,0.0723,6.8649,Semi-Annual,3.60B,108174.0,1.03B,Communication Services,Telecom Services,NZ,118.57
+PGW,PGG Wrightson Limited,NZ$2.21,0.11,4.977,0.0498,0.4146,Semi-Annual,166.82M,3814.0,1.07B,Industrials,Specialty Business Services,NZ,10.71
+BGP,Briscoe Group Limited,NZ$4.3,0.2,4.651,0.0465,0.7752,Semi-Annual,958.00M,5862.0,801.77M,Consumer Cyclical,Department Stores,NZ,16.72
+GXH,Green Cross Health Limited,NZ$1.93,0.11,5.699,0.057,0.4067,Semi-Annual,277.60M,2641.0,545.98M,Healthcare,Medical - Pharmaceuticals,NZ,13.63
+PCT,"Precinct Properties New Zealand Limited, Precinct Properties Investments Limited",NZ$1.0,0.07,7.0,0.07,,Quarterly,1.74B,879537.0,281.70M,Real Estate,REIT - Diversified,NZ,0.0
+NZX,NZX Limited,NZ$1.58,0.06,3.797,0.038,0.9007,Semi-Annual,520.20M,588776.0,137.96M,Financial Services,Financial Data & Stock Exchanges,NZ,22.83
+PFI,Property For Industry Limited,NZ$2.23,0.1,4.484,0.0448,0.5881,Quarterly,1.12B,211370.0,144.35M,Real Estate,REIT - Industrial,NZ,14.42
+CEN,Contact Energy Limited,NZ$8.57,0.4,4.667,0.0467,0.6357,Semi-Annual,9.18B,553994.0,3.24B,Utilities,Utilities - Renewable,NZ,20.7
+HLG,Hallenstein Glasson Holdings Limited,NZ$14.25,0.69,4.842,0.0484,0.5999,Semi-Annual,850.00M,13018.0,563.02M,Consumer Cyclical,Apparel Retail,NZ,14.38
+MCY,Mercury NZ Limited,NZ$6.7,0.27,4.03,0.0403,0.7072,Semi-Annual,9.55B,182541.0,3.22B,Utilities,Utilities - Renewable,NZ,29.58
+GEN,General Capital Limited,NZ$0.275,0.01,3.636,0.0364,0.258,Semi-Annual,25.27M,510.0,11.01M,Financial Services,Financial - Mortgages,NZ,9.27
+APL,Asset Plus Limited,NZ$0.171,0.01,5.848,0.0585,,Quarterly,56.58M,189.0,6.56M,Real Estate,REIT - Diversified,NZ,0.0
+TRA,Turners Automotive Group Limited,NZ$7.5,0.33,4.4,0.044,0.5757,Quarterly,687.58M,9686.0,450.17M,Consumer Cyclical,Auto - Dealerships,NZ,17.79
+MEL,Meridian Energy Limited,NZ$5.7,0.23,4.035,0.0404,2.8923,Semi-Annual,15.10B,992523.0,3.88B,Utilities,Utilities - Renewable,NZ,115.5
+NZL,New Zealand Rural Land Company Limited,NZ$0.91,0.05,5.495,0.0549,0.692,Quarterly,133.31M,28657.0,22.75M,Real Estate,Real Estate Services,NZ,14.56
+THL,Tourism Holdings Limited,NZ$2.93,0.11,3.754,0.0375,0.4027,Semi-Annual,648.98M,22592.0,852.87M,Consumer Cyclical,Auto - Recreational Vehicles,NZ,16.89
+VCT,Vector Limited,NZ$4.55,0.26,5.714,0.0571,1.0616,Semi-Annual,4.55B,41201.0,1.20B,Utilities,Utilities - Diversified,NZ,18.94
+FRW,Freightways Group Limited,NZ$12.7,0.45,3.543,0.0354,0.8041,Semi-Annual,2.28B,32778.0,1.46B,Industrials,Integrated Freight & Logistics,NZ,24.33
+NPH,Napier Port Holdings Limited,NZ$3.52,0.12,3.409,0.0341,0.8284,Semi-Annual,701.57M,168939.0,171.08M,Industrials,Marine Shipping,NZ,22.11
+SPN,South Port New Zealand Limited,NZ$7.91,0.29,3.666,0.0367,0.4723,Semi-Annual,207.74M,559.0,71.85M,Industrials,Industrial - Infrastructure Operations,NZ,12.95
+VHP,Vital Healthcare Property Trust,NZ$1.84,0.1,5.435,0.0543,,Quarterly,1.49B,288210.0,192.99M,Real Estate,REIT - Healthcare Facilities,NZ,0.0
+TAH,Third Age Health Services Limited,NZ$3.88,0.16,4.124,0.0412,0.4882,Quarterly,38.62M,520.0,24.70M,Healthcare,Medical Care Facilities,NZ,11.88
+SCL,Scales Corporation Limited,NZ$6.46,0.25,3.87,0.0387,0.3324,Semi-Annual,946.90M,37504.0,1.29B,Consumer Defensive,Packaged Foods,NZ,11.3
+SKL,Skellerup Holdings Limited,NZ$7.75,0.3,3.871,0.0387,0.7677,Semi-Annual,1.52B,337732.0,390.06M,Industrials,Industrial - Machinery,NZ,22.65
+FWL,Foley Wines Limited,NZ$0.6,0.02,3.333,0.0333,0.4477,Annual,39.44M,11.0,61.81M,Consumer Defensive,Beverages - Wineries & Distilleries,NZ,15.04
+SCT,Scott Technology Limited,NZ$2.34,0.09,3.846,0.0385,0.1867,Semi-Annual,198.65M,18868.0,294.12M,Industrials,Industrial - Machinery,NZ,12.65
+CHI,Channel Infrastructure NZ Limited,NZ$3.31,0.14,4.23,0.0423,2.3117,Semi-Annual,1.38B,150859.0,142.90M,Energy,Oil & Gas Refining & Marketing,NZ,73.85
+MFT,Mainfreight Limited,NZ$71.27,1.72,2.413,0.0241,0.5533,Semi-Annual,7.18B,124874.0,5.38B,Industrials,Integrated Freight & Logistics,NZ,22.93
+POT,Port of Tauranga Limited,NZ$8.36,0.21,2.512,0.0251,0.7716,Semi-Annual,5.69B,75880.0,486.47M,Industrials,Marine Shipping,NZ,36.51
+SUM,Summerset Group Holdings Limited,NZ$6.35,0.25,3.937,0.0394,0.094,Semi-Annual,1.55B,72150.0,388.36M,Healthcare,Medical Care Facilities,NZ,4.51
+ECH,Echelon Resources Ltd,,,,,,,,,,,,NZ,2.978
+CDI,CDL Investments New Zealand Limited,NZ$0.62,0.01,1.613,0.0161,0.2491,Annual,181.66M,9071.0,36.91M,Real Estate,Real Estate - Development,NZ,16.66
+AIA,Auckland International Airport Limited,NZ$8.94,0.13,1.454,0.0145,0.4126,Semi-Annual,15.20B,1605640.0,995.30M,Industrials,Airlines,NZ,45.27
+ATM,The a2 Milk Company Limited,NZ$8.95,0.21,2.346,0.0235,1.4689,Quarterly,6.49B,81875.0,1.97B,Consumer Defensive,Packaged Foods,NZ,57.52
+SAN,Sanford Limited,NZ$7.0,0.1,1.429,0.0143,0.1285,Semi-Annual,654.54M,22108.0,568.26M,Consumer Defensive,Agricultural Farm Products,NZ,9.09
+IFT,Infratil Limited,NZ$13.21,0.21,1.59,0.0159,0.2517,Semi-Annual,13.24B,496301.0,3.49B,Industrials,Conglomerates,NZ,23.68
+FPH,Fisher & Paykel Healthcare Corporation Limited,NZ$48.48,0.52,1.073,0.0107,0.4779,Semi-Annual,28.47B,500081.0,2.31B,Healthcare,Medical Instruments & Supplies,NZ,61.13
+VSL,Vulcan Steel Limited,NZ$7.23,0.08,1.107,0.0111,0.4254,Semi-Annual,1.06B,365426.0,,,Steel,NZ,51.35
+MCK,Millennium & Copthorne Hotels New Zealand Limited,NZ$3.12,0.03,0.962,0.0096,0.1888,Annual,428.24M,31.0,196.28M,Consumer Cyclical,Travel Lodging,NZ,19.63
+AFT,AFT Pharmaceuticals Limited,NZ$4.52,0.03,0.664,0.0066,0.1281,Annual,474.03M,2829.0,254.70M,Healthcare,Drug Manufacturers - Specialty & Generic,NZ,32.29
+CVT,Comvita Limited,NZ$0.76,0.0,0.0,0.0,,,98.68M,2964.0,212.96M,Consumer Defensive,Packaged Foods,NZ,7.62
+BFG,Burger Fuel Group Limited,NZ$0.37,,,,,,13.04M,222.0,24.58M,Consumer Cyclical,Restaurants,NZ,6.62
+ARX,Aroa Biosurgery Ltd,,,,,,,,,,,,NZ,50.701
+HMY,Harmoney Corp Ltd,,,,,,,,,,,,NZ,7.192
+FBU,Fletcher Building Limited,NZ$3.65,0.0,0.0,0.0,,,3.91B,202586.0,5.99B,Basic Materials,Building Materials,NZ,17.46
+PHL,Promisia Healthcare Limited,NZ$0.66,0.01,1.515,0.0151,0.0326,,35.02M,18147.0,42.72M,Healthcare,Medical Care Facilities,NZ,2.99
+SVR,Savor Limited,NZ$0.185,,,,,,14.20M,304.0,55.17M,Consumer Cyclical,Restaurants,NZ,11.05
+OCA,Oceania Healthcare Limited,NZ$0.63,0.0,0.0,0.0,,,456.27M,117511.0,268.77M,Healthcare,Medical Care Facilities,NZ,3841.46
+PYS,PaySauce Limited,NZ$0.192,,,,,,31.96M,36129.0,9.25M,Technology,Software - Application,NZ,101.11
+IKE,ikeGPS Group Limited,NZ$0.895,,,,,,174.52M,123.0,26.55M,Technology,"Hardware, Equipment & Parts",NZ,0.0
+RYM,Ryman Healthcare Limited,NZ$1.89,0.0,0.0,0.0,,,1.92B,5860215.0,854.47M,Healthcare,Medical Care Facilities,NZ,0.0
+CCC,Cooks Coffee Company Limited,NZ$0.133,,,,,,8.82M,257.0,13.09M,Consumer Cyclical,Restaurants,NZ,21.44
+SKC,SkyCity Entertainment Group Limited,NZ$0.71,0.0,0.0,0.0,,,782.65M,2892238.0,816.95M,Consumer Cyclical,"Gambling, Resorts & Casinos",NZ,40.39
+SKO,Serko Limited,NZ$1.16,,,,,,144.86M,2633.0,119.39M,Technology,Software - Application,NZ,0.0
+GTK,Gentrack Group Limited,NZ$4.63,0.0,0.0,0.0,,,520.75M,5194.0,228.34M,Technology,Software - Infrastructure,NZ,26.92
+ARB,ArborGen Holdings Limited,NZ$0.065,,,,,,33.03M,284.0,119.58M,Basic Materials,"Paper, Lumber & Forest Products",NZ,0.0
+AGL,Accordant Group Limited,NZ$0.138,0.0,0.0,0.0,,,9.28M,3073.0,171.64M,Industrials,Staffing & Employment Services,NZ,0.0
+BLT,BLIS Technologies Limited,NZ$0.025,0.0,0.0,0.0,,,31.98M,8074.0,14.71M,Healthcare,Biotechnology,NZ,50.0
+MPG,Metro Performance Glass Limited,NZ$1.005,0.0,0.0,0.0,,,24.71M,899.0,208.16M,Industrials,Building Materials,NZ,0.0
+STU,Steel & Tube Holdings Limited,NZ$0.29,0.0,0.0,0.0,,,53.25M,18037.0,438.86M,Basic Materials,Steel,NZ,0.0
+BPG,Black Pearl Group Limited,NZ$0.147,,,,,,14.46M,16884.0,,Technology,Software - Application,NZ,0.0
+TGG,T&G Global Limited,NZ$2.33,0.0,0.0,0.0,,,285.53M,383.0,1.57B,Consumer Defensive,Agricultural Farm Products,NZ,0.0
+TRU,TruScreen Group Limited,NZ$0.008,,,,,,8.05M,2821998.0,2.82M,Healthcare,Medical Devices,NZ,0.0
+BAI,Being AI Limited,NZ$0.003,,,,,,526.42K,9613.0,5.00K,Industrials,Conglomerates,NZ,0.08
+AIR,Air New Zealand Limited,NZ$0.385,0.0,0.0,0.0,,,1.22B,873089.0,7.02B,Industrials,Airlines,NZ,0.0
+ERD,EROAD Limited,NZ$0.8,,,,,,150.93M,17653.0,195.20M,Technology,Software - Infrastructure,NZ,0.0
+AOF,AoFrio Limited,NZ$0.045,,,,,,25.32M,163.0,73.92M,Industrials,Electrical Equipment & Parts,NZ,0.0
+RUA,Rua Bioscience Limited,NZ$0.026,,,,,,8.83M,1127.0,2.81M,Healthcare,Drug Manufacturers - Specialty & Generic,NZ,0.0
+BRW,Bremworth Limited,NZ$0.6,0.0,0.0,0.0,,,41.45M,2767.0,106.80M,Consumer Cyclical,Manufacturing - Textiles,NZ,0.0
+NZ,New Zealand Energy Corp,,,,,,,,,,,,NZ,0.0
+ENS,Enprise Group Limited,NZ$0.425,0.0,0.0,0.0,,,9.38M,63.0,26.29M,Technology,Software - Application,NZ,0.0
+BRL,Bathurst Resources Ltd,,,,,,,,,,,,NZ,0.0
+NTL,New Talisman Gold Mines Limited,NZ$0.006,,,,,,4.76M,560128.0,44.71K,Basic Materials,Gold,NZ,0.0
+PEB,Pacific Edge Limited,NZ$0.275,,,,,,341.52M,144522.0,13.01M,Healthcare,Medical - Diagnostics & Research,NZ,0.0
+ASKH,Astika Holdings Inc,,,,,,,,,,,,NZ,0.0
+KMD,KMD Brands Limited,NZ$2.54,0.0,0.0,0.0,,,182.82M,134162.0,1.05B,Consumer Cyclical,Apparel - Manufacturers,NZ,0.0
+RTO,RTO Ltd,,,,,,,,,70.03K,Financial Services,Shell Companies,NZ,0.0
+IPR,IPERION Limited,NZ$0.003,,,,,,1.54M,68096.0,,,Non-operating Establishments,NZ,0.0
+MMH,Marsden Maritime Holdings Ltd,,,,,,,,,,,,NZ,58.639
+MOV,MOVE Logistics Group Limited,NZ$0.182,0.0,0.0,0.0,,,23.23M,714.0,292.75M,Industrials,Integrated Freight & Logistics,NZ,73.39
+MEE,Me Today Limited,NZ$0.06,,,,,,5.67M,3634.0,6.53M,Consumer Defensive,Packaged Foods,NZ,1.81
+AFC,AFC Group Holdings Limited,NZ$0.001,,,,,,3.66M,100000.0,161.28K,Consumer Defensive,Food Distribution,NZ,
+AFI,Australian Foundation Investment Company Limited,NZ$8.54,0.49,5.738,0.0574,1.0984,Semi-Annual,10.41B,574.0,,,Asset Management,NZ,29.76
+ALF,Allied Farmers Limited,NZ$0.605,0.0,0.0,0.0,,,17.43M,6219.0,2.28M,Consumer Defensive,Agricultural Farm Products,NZ,5.94
+ANZ,ANZ Group Holdings Limited,NZ$48.56,2.03,4.18,0.0418,0.5472,Semi-Annual,146.24B,3171.0,,,Banks - Diversified,NZ,16.56
+BGH,BG Holdings Group Limited,NZ$0.145,0.0,0.0,0.0,,,1.45M,200.0,,,Shell Companies,NZ,
+BRM,Barramundi Limited,,,,,,,,,,Financial Services,Capital Markets,NZ,
+CRP,Chatham Rock Phosphate Limited,NZ$0.038,,,,,,4.43M,52624.0,,,Other Industrial Metals & Mining,NZ,
+EBO,EBOS Group Limited,NZ$21.4,1.21,5.654,0.0565,0.5691,Semi-Annual,4.43B,62732.0,23.65B,Healthcare,Medical Distribution,NZ,16.1
+GNZ,Goodman Property Trust,NZ$1.9,0.07,3.684,0.0368,0.4181,Quarterly,2.91B,686649.0,307.80M,Real Estate,Real Estate Investment Trusts,NZ,11.79
+KFL,Kingfish Limited,,,,,,,,,,Financial Services,Capital Markets,NZ,
+LOC,Locate Technologies Limited,NZ$0.04,,,,,,12.33M,124.0,,,"Trucking And Courier Services, Except Air",NZ,
+LOD,Lodestone Energy Limited,NZ$2.24,,,,,,438.04M,11527.0,,,Electric Services,NZ,
+MCKPA,Millennium & Copthorne Hotels New Zealand Limited,,,,,,,,,196.28M,Consumer Cyclical,Lodging,NZ,7.43
+MEX,Minerals Exploration Limited,NZ$0.065,,,,,,8.47M,5345.0,,,Gold,NZ,
+MHJ,Michael Hill International Limited,NZ$0.42,0.02,4.762,0.0476,0.7949,Annual,155.71M,345.0,,,Luxury Goods,NZ,13.6
+MKR,Manuka Resources Limited,NZ$0.057,,,,,,94.83M,5398.0,,,Other Precious Metals & Mining,NZ,
+MLN,Marlin Global Limited,NZ$0.74,0.07,9.459,0.0946,,Quarterly,170.62M,34928.0,,Financial Services,Asset Management,NZ,
+NZK,New Zealand King Salmon Investments Limited,NZ$0.255,0.0,0.0,0.0,,,137.24M,97959.0,176.58M,Consumer Defensive,Agricultural Farm Products,NZ,
+RAD,Radius Residential Care Limited,NZ$0.415,0.02,4.819,0.0482,0.5621,Semi-Annual,117.64M,64424.0,210.71M,Healthcare,Medical Care Facilities,NZ,10.56
+RGI,Rua Gold Inc.,NZ$1.51,,,,,,157.04M,4310.0,,,Other Industrial Metals & Mining,NZ,
+SMI,Santana Minerals Limited,NZ$0.61,,,,,,581.43M,453934.0,,,Other Precious Metals & Mining,NZ,
+SML,Synlait Milk Limited,NZ$0.52,,,,,,313.66M,30639.0,1.68B,Consumer Defensive,Packaged Foods,NZ,
+TCM,Taiko Critical Minerals Limited,NZ$0.275,,,,,,112.36M,2358.0,,,Metal Mining,NZ,
+TWL,Trade Window Holdings Limited,NZ$0.126,,,,,,20.58M,200.0,9.61M,Technology,Software - Application,NZ,
+VGL,Vista Group International Limited,NZ$2.78,0.0,0.0,0.0,,,665.22M,1847113.0,173.60M,Technology,Software - Application,NZ,357.92
+VNT,Ventia Services Group Limited,NZ$6.25,0.29,4.64,0.0464,0.7207,Semi-Annual,4.98B,2170.0,,,Infrastructure Operations,NZ,16.06
+WBC,Westpac Banking Corporation,NZ$46.27,1.9,4.106,0.0411,0.7731,Semi-Annual,158.40B,261.0,,,Banks - Diversified,NZ,18.98
+WCO,WasteCo Group Limited,NZ$0.006,,,,,,6.59M,743.0,70.22M,Industrials,Waste Management,NZ,
+WHS,The Warehouse Group Limited,NZ$0.735,0.0,0.0,0.0,,,253.84M,100346.0,3.03B,Consumer Cyclical,Department Stores,NZ,22.6
+WIN,Winton Land Limited,NZ$1.17,0.0,0.0,0.0,,,347.04M,22.0,188.84M,Real Estate,Real Estate - Development,NZ,15.85
